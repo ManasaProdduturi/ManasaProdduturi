@@ -1,4 +1,4 @@
-# Hi there, I'm Manasa 👋
+# Hey there!, I'm Manasa 👋
 
 ## 💻 About Me
 
