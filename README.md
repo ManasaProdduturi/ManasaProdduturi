@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi there, I'm Manasa 👋
 
-<!--
-**ManasaProdduturi/ManasaProdduturi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 About Me
 
-Here are some ideas to get you started:
+- 🎓 B.Tech CSE (AI) Student
+- 💡 Aspiring Software Engineer
+- 🌱 Currently learning C++, Data Structures & Algorithms
+- 🚀 Building projects to strengthen my development skills
+- 🎯 Goal: Become internship and placement ready
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+
+- C++
+- Git & GitHub
+- Data Structures & Algorithms
+
+*(More technologies will be added as I learn.)*
+
+---
+
+## 📚 Currently Working On
+
+- ✅ C++ Fundamentals
+- ✅ DSA & Problem Solving
+- ✅ Building Projects
+  
+
+---
+
+## 📂 Featured Repositories
+
+- 📌 DSA-with-CPP
+- 📌 (Coming Soon) Student Management System
+- 📌 (Coming Soon) Library Management System
+
+---
+
+## 📈 Current Focus
+
+- Writing clean and readable code
+- Understanding problem-solving deeply
+- Maintaining consistency
+- Learning one concept at a time
+
+---
+
+Thanks for visiting my profile! 😊
