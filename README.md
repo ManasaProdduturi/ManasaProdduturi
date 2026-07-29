@@ -26,15 +26,6 @@
 - ✅ DSA & Problem Solving
 - ✅ Building Projects
   
-
----
-
-## 📂 Featured Repositories
-
-- 📌 DSA-with-CPP
-- 📌 (Coming Soon) Student Management System
-- 📌 (Coming Soon) Library Management System
-
 ---
 
 ## 📈 Current Focus
